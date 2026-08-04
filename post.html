@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title id="pageTitle">diario — entrada</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-curtain" id="pageCurtain">
+    <span class="curtain-panel"></span>
+    <span class="curtain-panel"></span>
+    <span class="curtain-panel"></span>
+    <span class="curtain-panel"></span>
+  </div>
+  <pre class="hero-ascii" id="heroAscii" aria-hidden="true"></pre>
+  <div class="grid-lines"><span></span><span></span><span></span><span></span></div>
+  <div class="grid-lines-h"><span></span></div>
+  <nav class="topnav3">
+    <div class="nav-cell"><a href="index.html" class="current"><span class="nav-dot"></span>alejandro</a></div>
+    <div class="nav-cell"><a href="fotos.html"><span class="nav-dot"></span>fotos</a></div>
+    <div class="nav-cell"><a href="aham.html"><span class="nav-dot"></span>aham</a></div>
+  </nav>
+
+  <div class="shell">
+    <a class="back-link" href="index.html">&larr; volver al diario</a>
+
+    <article id="postArticle">
+      <!-- se llena por JS -->
+    </article>
+
+    <footer class="site-footer">
+      <span>escrito a mano, digitalizado con cariño</span>
+      <span id="footerYear"></span>
+    </footer>
+  </div>
+
+  <script src="js/posts.js"></script>
+  <script src="js/render-post.js"></script>
+  <script src="js/grid-lines.js"></script>
+  <script src="js/transitions.js"></script>
+  <script src="js/ascii-art.js"></script>
+</body>
+</html>

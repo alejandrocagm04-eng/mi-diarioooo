@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>diario</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-curtain" id="pageCurtain">
+    <span class="curtain-panel"></span>
+    <span class="curtain-panel"></span>
+    <span class="curtain-panel"></span>
+    <span class="curtain-panel"></span>
+  </div>
+  <pre class="hero-ascii" id="heroAscii" aria-hidden="true"></pre>
+  <div class="grid-lines"><span></span><span></span><span></span><span></span></div>
+  <div class="grid-lines-h"><span></span></div>
+  <nav class="topnav3">
+    <div class="nav-cell"><a href="index.html" class="current"><span class="nav-dot"></span>alejandro</a></div>
+    <div class="nav-cell"><a href="fotos.html"><span class="nav-dot"></span>fotos</a></div>
+    <div class="nav-cell"><a href="aham.html"><span class="nav-dot"></span>aham</a></div>
+  </nav>
+
+  <div class="shell">
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="hero-statement">
+          este es un lugar seguro yo, que sobre pienso mucho, lo que me atormenta aquí, se me va de la cabeza
+        </p>
+      </div>
+    </header>
+
+
+    <div class="entries-wrap">
+      <p class="entries-tag">diario</p>
+      <main id="entradas">
+        <!-- se llena por JS, agrupado por año -->
+      </main>
+
+      <footer class="site-footer">
+        <span>escrito a mano, digitalizado con cariño</span>
+        <span id="footerYear"></span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/posts.js"></script>
+  <script src="js/render-home.js"></script>
+  <script src="js/cursor-follow.js"></script>
+  <script src="js/grid-lines.js"></script>
+  <script src="js/transitions.js"></script>
+  <script src="js/scroll-reveal.js"></script>
+  <script src="js/ascii-art.js"></script>
+</body>
+</html>

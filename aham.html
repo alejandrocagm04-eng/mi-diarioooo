@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>diario — aham</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-curtain" id="pageCurtain">
+    <span class="curtain-panel"></span>
+    <span class="curtain-panel"></span>
+    <span class="curtain-panel"></span>
+    <span class="curtain-panel"></span>
+  </div>
+  <pre class="hero-ascii" id="heroAscii" aria-hidden="true"></pre>
+  <div class="grid-lines"><span></span><span></span><span></span><span></span></div>
+  <div class="grid-lines-h"><span></span></div>
+  <nav class="topnav3">
+    <div class="nav-cell"><a href="index.html"><span class="nav-dot"></span>alejandro</a></div>
+    <div class="nav-cell"><a href="fotos.html"><span class="nav-dot"></span>fotos</a></div>
+    <div class="nav-cell"><a href="aham.html" class="current"><span class="nav-dot"></span>aham</a></div>
+  </nav>
+
+  <div class="page-shell">
+    <div class="page-inner acerca-inner">
+      <p class="diary-statement">
+        seguimos trabajando, perdone las molestias
+      </p>
+
+      <footer class="site-footer" style="margin: 24px 28px 0; padding-top: 24px;">
+        <span>escrito a mano, digitalizado con cariño</span>
+        <span id="footerYear"></span>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("footerYear").textContent = "© " + new Date().getFullYear();
+  </script>
+  <script src="js/grid-lines.js"></script>
+  <script src="js/transitions.js"></script>
+  <script src="js/ascii-art.js"></script>
+</body>
+</html>
